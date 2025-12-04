@@ -1,0 +1,1 @@
+bunnyImage = ImageIO.read(new File("kelinci.png"));
